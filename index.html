@@ -3,80 +3,138 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name — Personal Website</title>
+  <title>DHet — SDK & Project Hub</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="logo">Your Name</a>
-      <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
+  <div class="top-banner">
+    <div class="container banner-inner">
+      <div class="brand-lockup">
+        <span class="brand-badge">SDK</span>
+        <a href="#" class="site-title">DHet Developer Hub</a>
+      </div>
+      <span class="build-tag">MAP // DEV_SKYBOX_01</span>
+    </div>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#overview" class="active">Overview</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#notes">Dev Notes</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <div class="nav-meta">128×128 GRID</div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <h1>Hi, I'm Your Name.</h1>
-        <p class="subtitle">
-          Developer, designer, and builder. I create clean tools, web apps, and interactive projects.
+  <div class="container page-layout">
+    <aside class="sidebar" aria-label="Sidebar index">
+      <div class="panel">
+        <div class="panel-header">Navigation</div>
+        <ul class="side-links">
+          <li><a href="#overview">Main Page</a></li>
+          <li><a href="#projects">Active Projects</a></li>
+          <li><a href="#notes">Mapping & Tools</a></li>
+          <li><a href="#contact">Links & Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">Object Properties</div>
+        <dl class="prop-list">
+          <div>
+            <dt>Handle</dt>
+            <dd>DHet</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Maps, Mods, Tools</dd>
+          </div>
+          <div>
+            <dt>Theme</dt>
+            <dd>Dev / Hammer / VDC</dd>
+          </div>
+        </dl>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section id="overview" class="hero-box">
+        <div class="dev-strip">128×128 // SKYBOX & BRUSH WORKSPACE</div>
+        <h1>DHet — Projects & Documentation</h1>
+        <p class="lead">
+          Personal hub for custom levels, game modifications, shaders, and standalone tools built with a classic SDK and level-editor mindset.
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="https://github.com/yourusername" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-orange">Browse Projects »</a>
+          <a href="https://github.com/dhetofficial" class="btn btn-dark" target="_blank" rel="noopener">GitHub Repository</a>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="about" class="section">
-      <div class="container">
-        <h2>About</h2>
-        <p>
-          Write a short paragraph introducing yourself, what you enjoy working on, and the technologies or creative fields you focus on.
-        </p>
-      </div>
-    </section>
+      <section id="projects" class="section-block">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <span class="tag">2 ENTRIES</span>
+        </div>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Projects</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Project One</h3>
-            <p>A brief description of what this project does and the tools used to build it.</p>
-            <a href="https://github.com/yourusername/project-one" target="_blank" rel="noopener">Source Code →</a>
+        <div class="card-grid">
+          <article class="doc-card">
+            <div class="card-top">
+              <span class="card-badge badge-orange">MOD / ENGINE</span>
+              <h3>Project One</h3>
+            </div>
+            <p>
+              Replace this description with details about your map, mod, or custom engine build and what makes it tick.
+            </p>
+            <a href="https://github.com/dhetofficial" class="card-link" target="_blank" rel="noopener">Open on GitHub »</a>
           </article>
 
-          <article class="card">
-            <h3>Project Two</h3>
-            <p>A brief description of another project, experiment, or open-source contribution.</p>
-            <a href="https://github.com/yourusername/project-two" target="_blank" rel="noopener">Source Code →</a>
+          <article class="doc-card">
+            <div class="card-top">
+              <span class="card-badge badge-slate">TOOLS / ASSETS</span>
+              <h3>Project Two</h3>
+            </div>
+            <p>
+              Replace this description with another project, shader experiment, or utility script you want to showcase.
+            </p>
+            <a href="https://github.com/dhetofficial" class="card-link" target="_blank" rel="noopener">Open on GitHub »</a>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact</h2>
-        <p>
-          Want to collaborate or say hello? Reach out via
-          <a href="mailto:you@example.com">you@example.com</a> or connect on
-          <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>.
+      <section id="notes" class="section-block">
+        <div class="section-header">
+          <h2>Dev Notes</h2>
+          <span class="tag">SPEC</span>
+        </div>
+        <div class="callout">
+          <p>
+            <strong>Grid & Contrast:</strong> Styled with dark Hammer/VDC tool panels, slate floor/sky tones, and high-visibility orange dev-texture accents.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section-block">
+        <div class="section-header">
+          <h2>Contact</h2>
+        </div>
+        <p class="body-copy">
+          Reach out via <a href="mailto:you@example.com">you@example.com</a> or check out repositories on
+          <a href="https://github.com/dhetofficial" target="_blank" rel="noopener">GitHub</a>.
         </p>
-      </div>
-    </section>
-  </main>
+      </section>
+    </main>
+  </div>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Your Name. Hosted on GitHub Pages.</p>
+  <footer class="status-bar">
+    <div class="container status-inner">
+      <span>Grid: 4</span>
+      <span>Snap: On</span>
+      <span>DHet © 2026</span>
     </div>
   </footer>
 </body>
